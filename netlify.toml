@@ -1,0 +1,3 @@
+[build]
+  command = 'mkdir -p dist && cp "Elemental Arena.html" dist/index.html'
+  publish = "dist"
